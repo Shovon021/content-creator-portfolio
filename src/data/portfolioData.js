@@ -336,6 +336,28 @@
     hasAudioTrack: true,
     aspect: "vertical"
   },
+  {
+    id: "proj-mukhenow",
+    brand: "Mukhe Now",
+    brandLogo: "/logos/mukhe_now_logo.webp",
+    viewCount: "1.1K",
+    location: "Dhaka",
+    category: "food",
+    categoryLabel: "Launch & Grand Opening Promotion, Food Experience Reviews",
+    title: "Try Mukhe Now Cotton Candy",
+    deliverable: "1x Food Experience Reel",
+    headline: "Mukhe Now cotton candy — mango, strawberry and blueberry flavours in cups and packets.",
+    story: "Food experience reel for Mukhe Now cotton candy: \"Try Mukhe Now!\" — mango, strawberry and blueberry flavours.",
+    impact: "মুখে নাও কটন ক্যান্ডি নিয়ে তৈরি এই রিলটি ব্র্যান্ডটির প্রমোশনের জন্য প্রকাশ করা হয়েছে।",
+    featured: false,
+    videoThumbnail: "/thumbnails/mukhe_now.webp",
+    videoUrl: "https://www.facebook.com/reel/2340592043394139/",
+    date: "Brand Collab",
+    shareSlug: "mukhe-now",
+    hasAudioTrack: true,
+    duration: 67,
+    aspect: "vertical"
+  },
   // 3. Fashion & Retail
   {
     id: "proj-ayeshasgallery",
@@ -942,7 +964,8 @@ export const clientLogos = [
   { id: 21, name: "Rice & Noodle Uttara", logo: "/logos/rice_noodle_logo.webp", type: "Restaurant & Dining" },
   { id: 22, name: "ChileKotha", logo: "/logos/chilekotha_logo.webp", type: "Home Decor & Lighting" },
   { id: 23, name: "Da Birulia", logo: "/logos/dabirulia_logo.webp", type: "Resort & Villa Stay" },
-  { id: 24, name: "Glow Touch", logo: "/logos/glow_touch_logo.webp", type: "Salon & Aesthetic Center" }
+  { id: 24, name: "Glow Touch", logo: "/logos/glow_touch_logo.webp", type: "Salon & Aesthetic Center" },
+  { id: 25, name: "Mukhe Now", logo: "/logos/mukhe_now_logo.webp", type: "Food & Drink" }
 ];
 
 export const statsTicker = [
