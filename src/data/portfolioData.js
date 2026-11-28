@@ -358,6 +358,27 @@
     duration: 67,
     aspect: "vertical"
   },
+  {
+    id: "proj-mehfil-e-gosht",
+    brand: "Mehfil-E-Gosht",
+    brandLogo: "/logos/mehfil_e_gosht_logo.webp",
+    viewCount: "1.6K",
+    location: "Uttara, Dhaka",
+    category: "food",
+    categoryLabel: "Launch & Grand Opening Promotion, Food Experience Reviews",
+    title: "Mandi Platter at Mehfil-E-Gosht — Uttara",
+    deliverable: "1x Food Experience Reel",
+    headline: "Slow-cooked mandi platter with whole chicken at Mehfil-E-Gosht, Uttara.",
+    story: "Food experience reel from Mehfil-E-Gosht, Uttara: \"Trying something new!!!\" — mandi platter with whole roasted chicken, yellow rice and sauce.",
+    impact: "উত্তরার মেহফিল-ই-গোশতের মান্দি প্ল্যাটার নিয়ে তৈরি এই রিলটি রেস্তোরাঁটির প্রমোশনের জন্য প্রকাশ করা হয়েছে।",
+    featured: false,
+    videoThumbnail: "/thumbnails/mehfil_e_gosht.webp",
+    videoUrl: "https://www.facebook.com/reel/1625362088770208/",
+    date: "Brand Collab",
+    shareSlug: "mehfil-e-gosht",
+    hasAudioTrack: true,
+    aspect: "vertical"
+  },
   // 3. Fashion & Retail
   {
     id: "proj-ayeshasgallery",
@@ -965,7 +986,8 @@ export const clientLogos = [
   { id: 22, name: "ChileKotha", logo: "/logos/chilekotha_logo.webp", type: "Home Decor & Lighting" },
   { id: 23, name: "Da Birulia", logo: "/logos/dabirulia_logo.webp", type: "Resort & Villa Stay" },
   { id: 24, name: "Glow Touch", logo: "/logos/glow_touch_logo.webp", type: "Salon & Aesthetic Center" },
-  { id: 25, name: "Mukhe Now", logo: "/logos/mukhe_now_logo.webp", type: "Food & Drink" }
+  { id: 25, name: "Mukhe Now", logo: "/logos/mukhe_now_logo.webp", type: "Food & Drink" },
+  { id: 26, name: "Mehfil-E-Gosht", logo: "/logos/mehfil_e_gosht_logo.webp", type: "Restaurant" }
 ];
 
 export const statsTicker = [
