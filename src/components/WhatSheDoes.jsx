@@ -24,16 +24,16 @@ export default function WhatSheDoes() {
       numEn: "2",
       titleBn: "ঠিক করে নিন",
       titleEn: "Align & Confirm",
-      descBn: "আইডিয়া, বাজেট আর পেমেন্টের নিয়ম একসাথে ঠিক হয়।",
-      descEn: "Campaign concept, deliverables, and package budget agreed upfront."
+      descBn: <>আইডিয়া, বাজেট আর পেমেন্টের নিয়ম একসাথে ঠিক হয় — বাজেট নিয়ে সাধারণ প্রশ্নের উত্তর <a href="#faq" className="underline underline-offset-2">FAQ-তে</a> আছে।</>,
+      descEn: <>Campaign concept, deliverables, and package budget agreed upfront — see the <a href="#faq" className="underline underline-offset-2">FAQ</a> for common budget questions.</>
     },
     {
       num: "৩",
       numEn: "3",
       titleBn: "শুট ও প্রকাশ",
       titleEn: "Shoot & Publish",
-      descBn: "আপনার জায়গায় গিয়ে শুট ও এডিট করি; আপনার বা আমার পেজে প্রকাশ।",
-      descEn: "On-location shoot and pro editing; published to our audience or yours."
+      descBn: <>আপনার জায়গায় গিয়ে শুট ও এডিট করি; আপনার বা আমার পেজে প্রকাশ — কাজের উদাহরণ <a href="#gallery" className="underline underline-offset-2">গ্যালারিতে</a> দেখুন।</>,
+      descEn: <>On-location shoot and pro editing; published to our audience or yours — see examples in the <a href="#gallery" className="underline underline-offset-2">gallery</a>.</>
     }
   ];
 

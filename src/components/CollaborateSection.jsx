@@ -96,7 +96,15 @@ export default function CollaborateSection({ isModal = false, onClose = () => {}
               Let’s Connect.
             </h2>
             <p className="text-sm sm:text-base text-zinc-600 leading-relaxed">
-              Have a campaign idea, cafe opening, or feedback? Just type your message on the right and send it directly — no phone number, email, or sign-up required.
+              Have a campaign idea, cafe opening, or feedback? Just type your message on the right and send it directly — no phone number, email, or sign-up required. Not sure yet? See{' '}
+              <a href="#services" className="underline underline-offset-4">
+                how we work
+              </a>{' '}
+              and the{' '}
+              <a href="#faq" className="underline underline-offset-4">
+                answers to common questions
+              </a>{' '}
+              first.
             </p>
           </div>
 

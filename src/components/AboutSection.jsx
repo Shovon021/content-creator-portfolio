@@ -44,7 +44,11 @@ export default function AboutSection() {
             </p>
             <p>
               Every collaboration starts with honest experience and ends with
-              a story your audience remembers.
+              a story your audience remembers — see the{' '}
+              <a href="#faq" className="underline underline-offset-4">
+                frequently asked questions
+              </a>
+              .
             </p>
             <p className="font-serif italic text-zinc-900">
               “Years of Tasting, Travelling &amp; Styling, So You Don’t Have

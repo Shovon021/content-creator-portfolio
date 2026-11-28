@@ -208,6 +208,19 @@ export default function WorkGallery({ projects = [], onPlayVideo }) {
           );
         })}
 
+        {/* Internal link: gallery → services & contact (SEO internal linking, inside existing section) */}
+        <p className="text-center text-xs sm:text-sm text-[#71716E] font-sans">
+          Like what you see? See{' '}
+          <a href="#services" className="underline underline-offset-4">
+            how we work
+          </a>{' '}
+          or{' '}
+          <a href="#contact" className="underline underline-offset-4">
+            send a message
+          </a>{' '}
+          to start your campaign.
+        </p>
+
       </div>
 
       {/* 4. "See impact" Screen-Centered Floating Modal */}
