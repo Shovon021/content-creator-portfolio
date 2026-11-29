@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Dear Ekra — sitemap.xml with image entries (live since 2026-11-22; 39 entries, lastmod updated 2026-11-28).
+<!-- Dear Ekra — sitemap.xml with image entries (live since 2026-11-22; 41 entries, lastmod updated 2026-11-29).
      Single-page site: all images belong to the homepage URL.
      Image titles are the exact card/look titles from src/data/portfolioData.js. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://mydearekra.pages.dev/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -171,6 +171,14 @@
     <image:image>
       <image:loc>https://mydearekra.pages.dev/thumbnails/glow_touch.webp</image:loc>
       <image:title>Pamper Yourself at Glow Touch — Panthapath, Dhaka — Rukaiya Binta Hossain Ekra (Dear Ekra)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://mydearekra.pages.dev/thumbnails/mukhe_now.webp</image:loc>
+      <image:title>Try Mukhe Now Cotton Candy — Rukaiya Binta Hossain Ekra (Dear Ekra)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://mydearekra.pages.dev/thumbnails/mehfil_e_gosht.webp</image:loc>
+      <image:title>Mandi Platter at Mehfil-E-Gosht — Uttara — Rukaiya Binta Hossain Ekra (Dear Ekra)</image:title>
     </image:image>
   </url>
 </urlset>
