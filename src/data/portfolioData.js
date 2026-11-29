@@ -359,6 +359,28 @@
     aspect: "vertical"
   },
   {
+    id: "proj-mukhenow-asmr",
+    brand: "Mukhe Now",
+    brandLogo: "/logos/mukhe_now_logo.webp",
+    viewCount: "65",
+    location: "Dhaka",
+    category: "food",
+    categoryLabel: "Launch & Grand Opening Promotion, Food Experience Reviews",
+    title: "Unboxing ASMR — Mukhe Now",
+    deliverable: "1x Food Experience Reel",
+    headline: "Unboxing ASMR with Mukhe Now cotton candy.",
+    story: "Food experience reel for Mukhe Now: \"Unboxing ASMR\" — Mukhe Now cotton-candy cups and packets.",
+    impact: "মুখে নাও কটন ক্যান্ডি আনবক্সিং নিয়ে তৈরি এই রিলটি ব্র্যান্ডটির প্রমোশনের জন্য প্রকাশ করা হয়েছে।",
+    featured: false,
+    videoThumbnail: "/thumbnails/mukhe_now_asmr.webp",
+    videoUrl: "https://www.facebook.com/reel/2157461228466237/",
+    date: "Brand Collab",
+    shareSlug: "mukhe-now-asmr",
+    hasAudioTrack: true,
+    duration: 36,
+    aspect: "vertical"
+  },
+  {
     id: "proj-mehfil-e-gosht",
     brand: "Mehfil-E-Gosht",
     brandLogo: "/logos/mehfil_e_gosht_logo.webp",
