@@ -401,6 +401,28 @@
     hasAudioTrack: true,
     aspect: "vertical"
   },
+  {
+    id: "proj-jotun",
+    brand: "Jotun",
+    brandLogo: "/logos/jotun_logo.webp",
+    viewCount: "66",
+    location: "Aftabnagar, Dhaka",
+    category: "food",
+    categoryLabel: "Launch & Grand Opening Promotion, Food Experience Reviews",
+    title: "Grand Opening of Jotun Showroom — Aftabnagar",
+    deliverable: "1x Brand Launch Reel",
+    headline: "Jotun's colour collections for your dream home — now at its Aftabnagar showroom.",
+    story: "Brand launch reel for Jotun, Aftabnagar: \"A beautiful home starts with the perfect colours!\" — grand opening of the Jotun showroom, explore 50 beautiful colours.",
+    impact: "আফতাবনগরে জোটান শোরুমের গ্র্যান্ড ওপেনিং নিয়ে তৈরি এই রিলটি ব্র্যান্ডটির প্রমোশনের জন্য প্রকাশ করা হয়েছে।",
+    featured: false,
+    videoThumbnail: "/thumbnails/jotun.webp",
+    videoUrl: "https://www.facebook.com/reel/1621067939315902/",
+    date: "Brand Collab",
+    shareSlug: "jotun",
+    hasAudioTrack: true,
+    duration: 73,
+    aspect: "vertical"
+  },
   // 3. Fashion & Retail
   {
     id: "proj-ayeshasgallery",
@@ -1009,7 +1031,8 @@ export const clientLogos = [
   { id: 23, name: "Da Birulia", logo: "/logos/dabirulia_logo.webp", type: "Resort & Villa Stay" },
   { id: 24, name: "Glow Touch", logo: "/logos/glow_touch_logo.webp", type: "Salon & Aesthetic Center" },
   { id: 25, name: "Mukhe Now", logo: "/logos/mukhe_now_logo.webp", type: "Food & Drink" },
-  { id: 26, name: "Mehfil-E-Gosht", logo: "/logos/mehfil_e_gosht_logo.webp", type: "Restaurant" }
+  { id: 26, name: "Mehfil-E-Gosht", logo: "/logos/mehfil_e_gosht_logo.webp", type: "Restaurant" },
+  { id: 27, name: "Jotun", logo: "/logos/jotun_logo.webp", type: "Paints & Home Interiors" }
 ];
 
 export const statsTicker = [
