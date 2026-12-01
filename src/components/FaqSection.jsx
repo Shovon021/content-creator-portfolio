@@ -2,7 +2,7 @@ import React from 'react';
 
 /**
  * FaqSection — visible FAQ section for SEO/GEO.
- * Same 10 questions as the FAQPage JSON-LD in index.html, so search engines
+ * Same 11 questions as the FAQPage JSON-LD in index.html, so search engines
  * and AI assistants can quote answers straight from the page. Content uses
  * ONLY verified facts from the live portfolio page. No invented claims.
  */
@@ -46,6 +46,10 @@ const faqs = [
   {
     q: 'Dear Ekra-কে কোথায় ফলো করা যাবে?',
     a: <>Facebook Page Dear Ekra (facebook.com/3kraneha), Instagram-এ dear.ekra এবং YouTube-এ @rukaiyabintahossain4183। <a href="#gallery" className="underline underline-offset-4">সব কাজের পোর্টফোলিও</a>: https://mydearekra.pages.dev/ — Rukaiya Binta Hossain Ekra (Dear Ekra), বাংলাদেশের কনটেন্ট ক্রিয়েটর ও ব্র্যান্ড প্রমোটার।</>
+  },
+  {
+    q: 'Dear Ekra কি নতুন দোকান বা শোরুমের গ্র্যান্ড ওপেনিং প্রমোশন করেন?',
+    a: <>হ্যাঁ — নতুন দোকান, শোরুম, ক্যাফে বা রেস্টুরেন্টের গ্র্যান্ড ওপেনিংয়ে গিয়ে শুট ও প্রফেশনাল এডিট করে লঞ্চ প্রমোশন রিল বানানো হয়। যেমন ঢাকার আফতাবনগরে Jotun শোরুমের গ্র্যান্ড ওপেনিং, Sultan&apos;s Dine-এর গ্র্যান্ড আউটলেট ওপেনিং, PaiMart ও Marshmallow Tech-এর গ্র্যান্ড ওপেনিং। ঢাকায় গ্র্যান্ড ওপেনিং প্রমোশন বুক করতে WhatsApp বা Facebook Page Dear Ekra-তে মেসেজ করুন — কাজের উদাহরণ পোর্টফোলিওর <a href="#gallery" className="underline underline-offset-4">গ্যালারিতে</a> দেখা যাবে।</>
   }
 ];
 
