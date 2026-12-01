@@ -423,6 +423,27 @@
     duration: 73,
     aspect: "vertical"
   },
+  {
+    id: "proj-chefs-door",
+    brand: "CHEFS DOOR",
+    brandLogo: "/logos/chefs_door_logo.webp",
+    viewCount: "2.1K",
+    location: "Elephant Road, Dhaka",
+    category: "food",
+    categoryLabel: "Launch & Grand Opening Promotion, Food Experience Reviews",
+    title: "Too Many Food Places in One Place — CHEFS DOOR",
+    deliverable: "1x Food Experience Reel",
+    headline: "Chicken nanban, katsu bowl and more at CHEFS DOOR food court, Elephant Road.",
+    story: "Food experience reel from CHEFS DOOR, Elephant Road: \"Too many food places in one place?!\" — chicken nanban & katsu bowl from Hokkaido, stir beef platter from Sizzle On, tangy thunder strips from ChickenG, blueberry cheesecake from Bake Aromen.",
+    impact: "এলিফ্যান্ট রোডের শেফস ডোর ফুড কোর্ট নিয়ে তৈরি এই রিলটি ফুড কোর্টটির প্রমোশনের জন্য প্রকাশ করা হয়েছে।",
+    featured: false,
+    videoThumbnail: "/thumbnails/chefs_door.webp",
+    videoUrl: "https://www.facebook.com/reel/1757460955343935/",
+    date: "Brand Collab",
+    shareSlug: "chefs-door",
+    hasAudioTrack: true,
+    aspect: "vertical"
+  },
   // 3. Fashion & Retail
   {
     id: "proj-ayeshasgallery",
@@ -1032,7 +1053,8 @@ export const clientLogos = [
   { id: 24, name: "Glow Touch", logo: "/logos/glow_touch_logo.webp", type: "Salon & Aesthetic Center" },
   { id: 25, name: "Mukhe Now", logo: "/logos/mukhe_now_logo.webp", type: "Food & Drink" },
   { id: 26, name: "Mehfil-E-Gosht", logo: "/logos/mehfil_e_gosht_logo.webp", type: "Restaurant" },
-  { id: 27, name: "Jotun", logo: "/logos/jotun_logo.webp", type: "Paints & Home Interiors" }
+  { id: 27, name: "Jotun", logo: "/logos/jotun_logo.webp", type: "Paints & Home Interiors" },
+  { id: 28, name: "CHEFS DOOR", logo: "/logos/chefs_door_logo.webp", type: "Premium Food Court" }
 ];
 
 export const statsTicker = [
