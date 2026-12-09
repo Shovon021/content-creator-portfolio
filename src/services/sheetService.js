@@ -1,7 +1,10 @@
 import { initialProjects } from '../data/portfolioData';
 
 // Permanent Google Sheet published CSV URL
-export const DEFAULT_SHEET_CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vQRbRtO-wz9r1jq5LKa6Ce_RnqKE3klDActaR0aSo7KPPhdUFADBl5cwJEUHarvuQLBvR2_hVnXThi1/pub?output=csv';
+// Updated 2026-12-09: points to the copy of the sheet owned by pubgtast9@gmail.com
+// (original sheet's owner Drive storage is full, 103 GB / 15 GB, so it can no longer be edited).
+// Copy ID 1xBvYInftbHt_TSNEejiiF4NkFiuV5lHiGXucT9XIpYo, tab gid 1028774210, 40 projects.
+export const DEFAULT_SHEET_CSV_URL = 'https://docs.google.com/spreadsheets/d/1xBvYInftbHt_TSNEejiiF4NkFiuV5lHiGXucT9XIpYo/export?format=csv&gid=1028774210';
 
 const LOCAL_STORAGE_CACHE_KEY = 'dear_ekra_sheet_projects_v3';
 const CACHE_TTL_MS = 60 * 1000; // 1 minute fresh cache before background revalidation
