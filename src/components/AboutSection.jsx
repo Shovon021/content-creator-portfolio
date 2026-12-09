@@ -31,8 +31,8 @@ export default function AboutSection() {
               creator and brand promoter in Bangladesh. Based in Dhaka, she
               creates brand promotion campaigns, product reviews, food and
               cafe reviews, fashion showcases, resort and destination
-              marketing, and professionally edited reels for brands across
-              Bangladesh — see her{' '}
+              marketing, lifestyle content and campus vlogs, and professionally
+              edited reels for brands across Bangladesh — see her{' '}
               <a href="#gallery" className="underline underline-offset-4">
                 campaigns and reels
               </a>{' '}
@@ -43,8 +43,8 @@ export default function AboutSection() {
               .
             </p>
             <p>
-              Every collaboration starts with honest experience and ends with
-              a story your audience remembers — see the{' '}
+              Every commercial collaboration starts with honest experience and
+              ends with a story your audience remembers — see the{' '}
               <a href="#faq" className="underline underline-offset-4">
                 frequently asked questions
               </a>
@@ -67,7 +67,7 @@ export default function AboutSection() {
             <p lang="bn">
               তাঁর কাজের মধ্যে আছে বিউটি ও স্কিনকেয়ার রিভিউ, ফুড রিভিউ ও ক্যাফে
               প্রমোশন, ফ্যাশন ও ব্র্যান্ড রিভিউ, ডেস্টিনেশন ও রিসোর্ট মার্কেটিং,
-              ক্যাম্পাস লাইফ ভ্লগ এবং প্রফেশনাল ভিডিও এডিটিং। Facebook ও
+              ক্যাম্পাস লাইফ ভ্লগ, লাইফস্টাইল কনটেন্ট এবং প্রফেশনাল ভিডিও এডিটিং। Facebook ও
               Instagram-এ তাঁর ১৯K+ ফলোয়ার, ৫৯৩+ প্রকাশিত রিল এবং ১২.৮M+ মোট
               ভিডিও ভিউ আছে।
             </p>
