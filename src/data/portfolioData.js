@@ -885,6 +885,28 @@
     duration: 19,
     aspect: "vertical"
   },
+  {
+    id: "proj-alka-park-resort",
+    brand: "ALKA Park & Resort",
+    brandLogo: "/logos/alka_park_resort_logo.webp",
+    viewCount: "963",
+    location: "Dhaka Udyan, Mohammadpur, Dhaka",
+    category: "travel",
+    categoryLabel: "Destination & Resort Marketing, Travel Review Content",
+    title: "A Perfect Day at ALKA Park & Resort — Dhaka Udyan",
+    deliverable: "1x Travel Experience Reel",
+    headline: "Food, rides and swimming — a perfect day at ALKA Park & Resort, Dhaka Udyan.",
+    story: "Travel experience reel from ALKA Park & Resort, Dhaka Udyan: \"খাওয়া-দাওয়া থেকে শুরু করে রাইড আর সুইমিং, জমজমাট একটা দিন কাটানোর পারফেক্ট ডেস্টিনেশন!\" — duck meat, kabab, rides and swimming.",
+    impact: "ঢাকা উদ্যানের আলকা পার্ক অ্যান্ড রিসোর্ট নিয়ে তৈরি এই রিলটি রিসোর্টটির প্রমোশনের জন্য প্রকাশ করা হয়েছে।",
+    featured: false,
+    videoThumbnail: "/thumbnails/alka_park_resort.webp",
+    videoUrl: "https://www.facebook.com/reel/2933242860394094/",
+    date: "Brand Collab",
+    shareSlug: "alka-park-resort",
+    hasAudioTrack: true,
+    duration: 165,
+    aspect: "vertical"
+  },
   // 5. Personal Vlogs & Campus Life
   {
     id: "proj-commutevlog",
@@ -1145,7 +1167,8 @@ export const clientLogos = [
   { id: 28, name: "CHEFS DOOR", logo: "/logos/chefs_door_logo.webp", type: "Premium Food Court" },
   { id: 29, name: "Sparrow TR", logo: "/logos/sparrow_tr_logo.webp", type: "Furniture & Home Decor" },
   { id: 30, name: "Ghorolux", logo: "/logos/ghorolux_logo.webp", type: "Home Decor" },
-  { id: 31, name: "BELLE Beauty Parlour", logo: "/logos/belle_beauty_parlour_logo.webp", type: "Beauty Salon" }
+  { id: 31, name: "BELLE Beauty Parlour", logo: "/logos/belle_beauty_parlour_logo.webp", type: "Beauty Salon" },
+  { id: 32, name: "ALKA Park & Resort", logo: "/logos/alka_park_resort_logo.webp", type: "Park & Resort" }
 ];
 
 export const statsTicker = [
