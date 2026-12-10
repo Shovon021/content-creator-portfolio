@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Dear Ekra — sitemap.xml with image entries (live since 2026-11-22; 44 entries, lastmod updated 2026-12-03).
+<!-- Dear Ekra — sitemap.xml with image entries (live since 2026-11-22; 48 entries, lastmod updated 2026-12-10).
      Single-page site: all images belong to the homepage URL.
      Image titles are the exact card/look titles from src/data/portfolioData.js. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://mydearekra.pages.dev/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -191,6 +191,22 @@
     <image:image>
       <image:loc>https://mydearekra.pages.dev/thumbnails/chefs_door.webp</image:loc>
       <image:title>Too Many Food Places in One Place — CHEFS DOOR — Rukaiya Binta Hossain Ekra (Dear Ekra)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://mydearekra.pages.dev/thumbnails/sparrow_tr.webp</image:loc>
+      <image:title>A Small Makeover with Sparrow TR's Wall Shelf — Rukaiya Binta Hossain Ekra (Dear Ekra)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://mydearekra.pages.dev/thumbnails/ghorolux.webp</image:loc>
+      <image:title>A Corner of the Wall, Styled with Ghorolux — Rukaiya Binta Hossain Ekra (Dear Ekra)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://mydearekra.pages.dev/thumbnails/ghorolux_2.webp</image:loc>
+      <image:title>Ghorolux Wall Shelf — 35&quot; x 24&quot; Wooden Shelves &amp; Floating Shelves — Rukaiya Binta Hossain Ekra (Dear Ekra)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://mydearekra.pages.dev/thumbnails/belle_beauty_parlour.webp</image:loc>
+      <image:title>Pamper Yourself at BELLE Beauty Parlour — Aftabnagar — Rukaiya Binta Hossain Ekra (Dear Ekra)</image:title>
     </image:image>
   </url>
 </urlset>
