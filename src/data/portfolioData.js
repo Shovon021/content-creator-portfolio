@@ -694,6 +694,28 @@
     duration: 64,
     aspect: "vertical"
   },
+  {
+    id: "proj-koshongi",
+    brand: "Koshongi",
+    brandLogo: "/logos/koshongi_logo.webp",
+    viewCount: "197",
+    location: "Dhaka, Bangladesh",
+    category: "fashion",
+    categoryLabel: "Fashion Styling & Collection Showcase, Brand Product Review",
+    title: "Register as a Koshongi Partner — Your Time, Your Opportunity",
+    deliverable: "1x Brand Promotion Reel",
+    headline: "Turn your free time into an opportunity — register on Koshongi.",
+    story: "Brand promotion reel for Koshongi (koshongi.com), Dhaka: \"ভালো পড়ানোর স্কিলকে কাজে লাগাতে পারলে দেরী কেনো? রেজিস্টার করে ফেলো Koshongi তে!\" — work at a time that suits you, as a Koshongi Partner.",
+    impact: "ঢাকার Koshongi প্ল্যাটফর্মে পার্টনার হিসেবে রেজিস্টার করার প্রমোশনের জন্য এই রিলটি প্রকাশ করা হয়েছে।",
+    featured: false,
+    videoThumbnail: "/thumbnails/koshongi.webp",
+    videoUrl: "https://www.facebook.com/reel/1717313526843924/",
+    date: "Brand Collab",
+    shareSlug: "koshongi",
+    hasAudioTrack: true,
+    duration: 28,
+    aspect: "vertical"
+  },
   // 4. Travel & Destination Getaways
   {
     id: "proj-basecamp",
@@ -1168,7 +1190,8 @@ export const clientLogos = [
   { id: 29, name: "Sparrow TR", logo: "/logos/sparrow_tr_logo.webp", type: "Furniture & Home Decor" },
   { id: 30, name: "Ghorolux", logo: "/logos/ghorolux_logo.webp", type: "Home Decor" },
   { id: 31, name: "BELLE Beauty Parlour", logo: "/logos/belle_beauty_parlour_logo.webp", type: "Beauty Salon" },
-  { id: 32, name: "ALKA Park & Resort", logo: "/logos/alka_park_resort_logo.webp", type: "Park & Resort" }
+  { id: 32, name: "ALKA Park & Resort", logo: "/logos/alka_park_resort_logo.webp", type: "Park & Resort" },
+  { id: 33, name: "Koshongi", logo: "/logos/koshongi_logo.webp", type: "Companionship Platform" }
 ];
 
 export const statsTicker = [
