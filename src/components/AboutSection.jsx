@@ -55,14 +55,14 @@ export default function AboutSection() {
               To Guess.”
             </p>
             <p>
-              Trusted by 20+ brands &amp; loved by 19K+ followers on Facebook
+              Trusted by 33+ brands &amp; loved by 19K+ followers on Facebook
               &amp; Instagram.
             </p>
             <p lang="bn">
               রুকাইয়া বিনতে হোসেন ইকরা (Rukaiya Binta Hossain Ekra), যিনি Dear
               Ekra নামে পরিচিত, বাংলাদেশের একজন কনটেন্ট ক্রিয়েটর ও ব্র্যান্ড
               প্রমোটার। ঢাকা-ভিত্তিক ব্র্যান্ড প্রমোশন, প্রোডাক্ট রিভিউ ও ভিডিও
-              কনটেন্টের মাধ্যমে তিনি ২০+ ব্র্যান্ডের সঙ্গে কাজ করেছেন।
+              কনটেন্টের মাধ্যমে তিনি ৩৩+ ব্র্যান্ডের সঙ্গে কাজ করেছেন।
             </p>
             <p lang="bn">
               তাঁর কাজের মধ্যে আছে বিউটি ও স্কিনকেয়ার রিভিউ, ফুড রিভিউ ও ক্যাফে

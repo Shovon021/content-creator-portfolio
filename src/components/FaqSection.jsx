@@ -9,7 +9,7 @@ import React from 'react';
 const faqs = [
   {
     q: 'Rukaiya Binta Hossain Ekra কে?',
-    a: <>Rukaiya Binta Hossain Ekra, যিনি <a href="#about" className="underline underline-offset-4">Dear Ekra</a> নামে পরিচিত, বাংলাদেশের একজন কনটেন্ট ক্রিয়েটর ও ব্র্যান্ড প্রমোটার। তাঁর নাম Ruqaiya Binte Hossain Ekra বানানেও খোঁজা হয়। তিনি 20+ ব্র্যান্ডের সঙ্গে কাজ করেছেন এবং Facebook ও Instagram-এ তাঁর 19K+ ফলোয়ার আছে।</>
+    a: <>Rukaiya Binta Hossain Ekra, যিনি <a href="#about" className="underline underline-offset-4">Dear Ekra</a> নামে পরিচিত, বাংলাদেশের একজন কনটেন্ট ক্রিয়েটর ও ব্র্যান্ড প্রমোটার। তাঁর নাম Ruqaiya Binte Hossain Ekra বানানেও খোঁজা হয়। তিনি 33+ ব্র্যান্ডের সঙ্গে কাজ করেছেন এবং Facebook ও Instagram-এ তাঁর 19K+ ফলোয়ার আছে।</>
   },
   {
     q: 'Dear Ekra কী ধরনের কাজ করেন?',
@@ -41,7 +41,7 @@ const faqs = [
   },
   {
     q: 'Dear Ekra কোন কোন ব্র্যান্ডের সঙ্গে কাজ করেছেন?',
-    a: <>Dear Ekra বাংলাদেশে ব্র্যান্ড প্রমোশন ও কনটেন্ট ক্রিয়েশন করেন — 20+ ব্র্যান্ড ও লোকাল ব্যবসার সঙ্গে কাজের অভিজ্ঞতা, 593+ প্রকাশিত রিল এবং 12.8M+ মোট ভিডিও ভিউ। পোর্টফোলিওতে থাকা উদাহরণের মধ্যে আছে Sultan&apos;s Dine, Japan Bazar, Igloo Ice Cream, Artistyan Cafe, HER Studio &amp; Salon, Ayesha&apos;s De Gallery, Tehani Premium Tea এবং আরও অনেকে। ঢাকা-ভিত্তিক অন-লোকেশন শুট ও প্রফেশনাল ভিডিও এডিটিংসহ প্রতিটি ক্যাম্পেইন আগেই আইডিয়া, ডেলিভারেবল আর বাজেট ঠিক করে নেওয়া হয় — পুরো তালিকা ও ভিডিও পোর্টফোলিওর <a href="#gallery" className="underline underline-offset-4">গ্যালারিতে</a> দেখা যাবে।</>
+    a: <>Dear Ekra বাংলাদেশে ব্র্যান্ড প্রমোশন ও কনটেন্ট ক্রিয়েশন করেন — 33+ ব্র্যান্ড ও লোকাল ব্যবসার সঙ্গে কাজের অভিজ্ঞতা, 593+ প্রকাশিত রিল এবং 12.8M+ মোট ভিডিও ভিউ। পোর্টফোলিওতে থাকা উদাহরণের মধ্যে আছে Sultan&apos;s Dine, Japan Bazar, Igloo Ice Cream, Artistyan Cafe, HER Studio &amp; Salon, Ayesha&apos;s De Gallery, Tehani Premium Tea এবং আরও অনেকে। ঢাকা-ভিত্তিক অন-লোকেশন শুট ও প্রফেশনাল ভিডিও এডিটিংসহ প্রতিটি ক্যাম্পেইন আগেই আইডিয়া, ডেলিভারেবল আর বাজেট ঠিক করে নেওয়া হয় — পুরো তালিকা ও ভিডিও পোর্টফোলিওর <a href="#gallery" className="underline underline-offset-4">গ্যালারিতে</a> দেখা যাবে।</>
   },
   {
     q: 'Dear Ekra-কে কোথায় ফলো করা যাবে?',
