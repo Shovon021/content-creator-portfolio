@@ -716,6 +716,28 @@
     duration: 28,
     aspect: "vertical"
   },
+  {
+    id: "proj-walton-plaza",
+    brand: "WALTON Plaza",
+    brandLogo: "/logos/walton_logo.webp",
+    viewCount: "722",
+    location: "Banasree, Dhaka",
+    category: "fashion",
+    categoryLabel: "Fashion Styling & Collection Showcase, Brand Product Review",
+    title: "WALTON Plaza শীতের উৎসব — Winter Festival at Banasree",
+    deliverable: "1x Brand Promotion Reel",
+    headline: "WALTON Plaza winter festival — শীতের উৎসব at Banasree.",
+    story: "Brand promotion reel for WALTON Plaza Banasree: \"WALTON Plaza শীতের উৎসব\" — Ekra at the store entrance and inside with a WALTON electric room heater during the winter festival.",
+    impact: "বনশ্রীর ওয়ালটন প্লাজার শীতের উৎসব প্রমোশনের জন্য এই রিলটি প্রকাশ করা হয়েছে।",
+    featured: false,
+    videoThumbnail: "/thumbnails/walton.webp",
+    videoUrl: "https://www.facebook.com/reel/1043176588094941/",
+    date: "Brand Collab",
+    shareSlug: "walton-plaza",
+    hasAudioTrack: true,
+    duration: 91,
+    aspect: "vertical"
+  },
   // 4. Travel & Destination Getaways
   {
     id: "proj-basecamp",
@@ -1191,7 +1213,8 @@ export const clientLogos = [
   { id: 30, name: "Ghorolux", logo: "/logos/ghorolux_logo.webp", type: "Home Decor" },
   { id: 31, name: "BELLE Beauty Parlour", logo: "/logos/belle_beauty_parlour_logo.webp", type: "Beauty Salon" },
   { id: 32, name: "ALKA Park & Resort", logo: "/logos/alka_park_resort_logo.webp", type: "Park & Resort" },
-  { id: 33, name: "Koshongi", logo: "/logos/koshongi_logo.webp", type: "Companionship Platform" }
+  { id: 33, name: "Koshongi", logo: "/logos/koshongi_logo.webp", type: "Companionship Platform" },
+  { id: 34, name: "WALTON Plaza", logo: "/logos/walton_logo.webp", type: "Electronics & Appliances" }
 ];
 
 export const statsTicker = [

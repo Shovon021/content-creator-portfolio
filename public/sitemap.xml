@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Dear Ekra — sitemap.xml with image entries (live since 2026-11-22; 51 entries, lastmod updated 2026-12-15).
+<!-- Dear Ekra — sitemap.xml with image entries (live since 2026-11-22; 52 entries, lastmod updated 2026-12-16).
      Single-page site: all images belong to the homepage URL.
      Image titles are the exact card/look titles from src/data/portfolioData.js. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://mydearekra.pages.dev/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -220,6 +220,10 @@
     <image:image>
       <image:loc>https://mydearekra.pages.dev/thumbnails/koshongi.webp</image:loc>
       <image:title>Register as a Koshongi Partner — Your Time, Your Opportunity — Rukaiya Binta Hossain Ekra (Dear Ekra)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://mydearekra.pages.dev/thumbnails/walton.webp</image:loc>
+      <image:title>WALTON Plaza শীতের উৎসব — Winter Festival at Banasree — Rukaiya Binta Hossain Ekra (Dear Ekra)</image:title>
     </image:image>
   </url>
 </urlset>
