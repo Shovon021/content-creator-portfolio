@@ -466,6 +466,50 @@
     hasAudioTrack: true,
     aspect: "vertical"
   },
+  {
+    id: "proj-sana-foods",
+    brand: "SANA FOODS",
+    brandLogo: "/logos/sana_foods_logo.webp",
+    viewCount: "1.4K",
+    location: "Demra, Dhaka",
+    category: "food",
+    categoryLabel: "Launch & Grand Opening Promotion, Food Experience Reviews",
+    title: "New Restaurant in Demra — SANA FOODS Multi Cuisine Restaurant",
+    deliverable: "1x Brand Promotion Reel",
+    headline: "New multi-cuisine restaurant in Demra — SANA FOODS food experience.",
+    story: "Food experience reel for SANA FOODS, Demra, Dhaka: \"New Restaurant in Demra\" — Ekra tries the Chicken Tengari Kebab and more at the new multi-cuisine restaurant.",
+    impact: "ডেমরার নতুন মাল্টি-কুইজিন রেস্টুরেন্ট SANA FOODS-এর খাবারের অভিজ্ঞতা নিয়ে এই রিলটি প্রকাশ করা হয়েছে।",
+    featured: false,
+    videoThumbnail: "/thumbnails/sana_foods.webp",
+    videoUrl: "https://www.facebook.com/reel/1160032990070848/",
+    date: "Brand Collab",
+    shareSlug: "sana-foods",
+    hasAudioTrack: true,
+    duration: 122,
+    aspect: "vertical"
+  },
+  {
+    id: "proj-artistyan-cafe-therapy",
+    brand: "Artistyan Cafe",
+    brandLogo: "/logos/logo7.webp",
+    viewCount: "294",
+    location: "Aftabnagar, Dhaka",
+    category: "food",
+    categoryLabel: "Launch & Grand Opening Promotion, Food Experience Reviews",
+    title: "A Little Café Therapy — Artistyan Cafe, Aftabnagar",
+    deliverable: "1x Brand Promotion Reel",
+    headline: "A little café therapy at Artistyan Cafe, Aftabnagar.",
+    story: "Café experience reel for Artistyan Cafe, Aftabnagar: \"A little café therapy\" — coffee and café vibes at Artistyan Cafe.",
+    impact: "আফতাবনগরের Artistyan Cafe-তে কফি আর ক্যাফে অভিজ্ঞতা নিয়ে এই রিলটি প্রকাশ করা হয়েছে।",
+    featured: false,
+    videoThumbnail: "/thumbnails/artistyan_cafe_therapy.webp",
+    videoUrl: "https://www.facebook.com/reel/1886686662326857/",
+    date: "Brand Collab",
+    shareSlug: "artistyan-cafe-therapy",
+    hasAudioTrack: true,
+    duration: 21,
+    aspect: "vertical"
+  },
   // 3. Fashion & Retail
   {
     id: "proj-ayeshasgallery",
@@ -1214,7 +1258,8 @@ export const clientLogos = [
   { id: 31, name: "BELLE Beauty Parlour", logo: "/logos/belle_beauty_parlour_logo.webp", type: "Beauty Salon" },
   { id: 32, name: "ALKA Park & Resort", logo: "/logos/alka_park_resort_logo.webp", type: "Park & Resort" },
   { id: 33, name: "Koshongi", logo: "/logos/koshongi_logo.webp", type: "Companionship Platform" },
-  { id: 34, name: "WALTON Plaza", logo: "/logos/walton_logo.webp", type: "Electronics & Appliances" }
+  { id: 34, name: "WALTON Plaza", logo: "/logos/walton_logo.webp", type: "Electronics & Appliances" },
+  { id: 35, name: "SANA FOODS", logo: "/logos/sana_foods_logo.webp", type: "Multi Cuisine Restaurant" }
 ];
 
 export const statsTicker = [
