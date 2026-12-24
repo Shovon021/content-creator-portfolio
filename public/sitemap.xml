@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Dear Ekra — sitemap.xml with image entries (live since 2026-11-22; 54 entries, lastmod updated 2026-12-18)).
+<!-- Dear Ekra — sitemap.xml with image entries (live since 2026-11-22; 55 entries, lastmod updated 2026-12-24)).
      Single-page site: all images belong to the homepage URL.
      Image titles are the exact card/look titles from src/data/portfolioData.js. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://mydearekra.pages.dev/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -232,6 +232,10 @@
     <image:image>
       <image:loc>https://mydearekra.pages.dev/thumbnails/artistyan_cafe_therapy.webp</image:loc>
       <image:title>A Little Café Therapy — Artistyan Cafe, Aftabnagar — Rukaiya Binta Hossain Ekra (Dear Ekra)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://mydearekra.pages.dev/thumbnails/sana_foods_who.webp</image:loc>
+      <image:title>Who Should I Take to SANA FOODS? — Demra, Dhaka — Rukaiya Binta Hossain Ekra (Dear Ekra)</image:title>
     </image:image>
   </url>
 </urlset>

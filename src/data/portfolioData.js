@@ -510,6 +510,28 @@
     duration: 21,
     aspect: "vertical"
   },
+  {
+    id: "proj-sana-foods-who",
+    brand: "SANA FOODS",
+    brandLogo: "/logos/sana_foods_logo.webp",
+    viewCount: "71",
+    location: "Demra, Dhaka",
+    category: "food",
+    categoryLabel: "Launch & Grand Opening Promotion, Food Experience Reviews",
+    title: "Who Should I Take to SANA FOODS? — Demra, Dhaka",
+    deliverable: "1x Brand Promotion Reel",
+    headline: "A night at SANA FOODS multi-cuisine restaurant in Demra — who should I take along?",
+    story: "Food experience reel for SANA FOODS, Demra, Dhaka: \"কাকে নিয়ে যাবো SANA FOODS এ?\" — a nighttime visit to the multi-cuisine restaurant, with rooftop live music.",
+    impact: "ডেমরার SANA FOODS মাল্টি-কুইজিন রেস্টুরেন্টে রাতের অভিজ্ঞতা নিয়ে এই রিলটি প্রকাশ করা হয়েছে।",
+    featured: false,
+    videoThumbnail: "/thumbnails/sana_foods_who.webp",
+    videoUrl: "https://www.facebook.com/reel/1693176685678633/",
+    date: "Brand Collab",
+    shareSlug: "sana-foods-who",
+    hasAudioTrack: true,
+    duration: 74,
+    aspect: "vertical"
+  },
   // 3. Fashion & Retail
   {
     id: "proj-ayeshasgallery",
