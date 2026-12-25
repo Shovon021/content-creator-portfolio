@@ -1,10 +1,12 @@
-# Dear Ekra — Official Creator Portfolio
+# Rukaiya Binta Hossain Ekra — Dear Ekra Official Portfolio
 
-A high-converting, modern creator portfolio website for **Dear Ekra (Rukaiya Binta Hossain)** — Dhaka's leading Lifestyle, Food, Beauty, and Travel storytelling creator.
+**Official portfolio:** https://mydearekra.pages.dev/
+
+Dear Ekra (Rukaiya Binta Hossain Ekra) is a Bangladesh brand promoter and content creator for lifestyle, food, beauty, fashion and travel brands.
 
 ## Features
 
-- **Dynamic Hero Section**: Real metric counters (2.4M+ Top Reel, 16K+ Followers, 593+ Reels, 12.8M+ Total Views) and an interactive 8-look portrait showcase with auto-cycling.
+- **Dynamic Hero Section**: Real metric counters (2.4M+ Top Reel, 19K+ Followers, 593+ Reels, 12.8M+ Total Views) and an interactive 8-look portrait showcase with auto-cycling.
 - **Capsule Sticky Header**: Floating luxury bar with interactive heartbeat, smooth section navigation, social icons, and quick-contact drawer.
 - **Curated Kinetic Statement**: Fluid scroll-reactive typography powered by Motion.
 - **Verified Video Reel Gallery**: Category-filtered gallery (Food & Cafe Reviews, Beauty & Skincare, Fashion & Styling, Travel & Staycations, Campus Life & Tech) with in-site autoplay previews and fullscreen Facebook reel playback.
