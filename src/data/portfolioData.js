@@ -783,6 +783,28 @@
     aspect: "vertical"
   },
   {
+    id: "proj-koshongi-2",
+    brand: "Koshongi",
+    brandLogo: "/logos/koshongi_logo.webp",
+    viewCount: "156",
+    location: "Dhaka, Bangladesh",
+    category: "tech",
+    categoryLabel: "Tech Review & App Promotion",
+    title: "Your Time, Your Choice, Your Company — Register on Koshongi",
+    deliverable: "1x Brand Promotion Reel",
+    headline: "Your time, your choice, your company — register on Koshongi.com.",
+    story: "Brand promotion reel for Koshongi (koshongi.com), Dhaka: \"your time , your choice ,your company! Register Koshongi.com\" — register as a Koshongi Partner and work on your own schedule.",
+    impact: "ঢাকার Koshongi প্ল্যাটফর্মে পার্টনার হিসেবে রেজিস্টার করার প্রমোশনের জন্য এই রিলটি প্রকাশ করা হয়েছে।",
+    featured: false,
+    videoThumbnail: "/thumbnails/koshongi_2.webp",
+    videoUrl: "https://www.facebook.com/reel/29723595287295809/",
+    date: "Brand Collab",
+    shareSlug: "koshongi-2",
+    hasAudioTrack: true,
+    duration: 45,
+    aspect: "vertical"
+  },
+  {
     id: "proj-walton-plaza",
     brand: "WALTON Plaza",
     brandLogo: "/logos/walton_logo.webp",
